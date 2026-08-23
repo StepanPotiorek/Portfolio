@@ -9,10 +9,10 @@ export const site = {
   colophon: 'Built with faith, gratitude, and a desire to serve people well.',
 
   /**
-   * Derived from project context (Filipino workforce experience in CZ).
-   * Confirm before launch.
+   * Public location — several places share this name, so the postal code
+   * 739 59 must ALWAYS accompany "Střítež". Never display a street address.
    */
-  location: 'Czech Republic',
+  location: 'Střítež, 739 59, Czech Republic',
 
   /** Contact channels — awaiting decision, rendered nowhere while null. */
   links: {
