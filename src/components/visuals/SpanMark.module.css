@@ -1,0 +1,61 @@
+.span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.end {
+  font-size: var(--text-size-sm);
+  font-weight: 550;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.lineTrack {
+  position: relative;
+  flex: 1;
+  height: 1px;
+}
+
+.line {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 1px;
+  background: var(--line);
+}
+
+.node {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  translate: -50% -50%;
+}
+
+/* Draw-in — meaning through motion, static without it. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .line {
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+
+  html.js .node {
+    scale: 0;
+  }
+
+  html.js .is-visible .line {
+    transform: scaleX(1);
+    transition: transform 900ms var(--ease-out) 150ms;
+  }
+
+  html.js .is-visible .node {
+    scale: 1;
+    transition: scale var(--duration-base) var(--ease-out) 850ms;
+  }
+}

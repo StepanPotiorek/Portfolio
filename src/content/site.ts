@@ -22,9 +22,14 @@ export const site = {
 } as const
 
 /**
- * The eight movements, in visitor order.
- * Depth architecture beneath them: GOD → IDENTITY → VALUES → PEOPLE → WORK →
- * COORDINATION → BUILDING → FUTURE (descent to bedrock, then ascent).
+ * Depth architecture — the load-bearing order of the whole site.
+ *
+ *   JESUS CHRIST → identity → values → how I see people → how I serve →
+ *   how I work → experience → what I build → where I go next
+ *
+ * Every movement draws its meaning from the layers above it. Faith is the
+ * invisible foundation: expressed through language, values and structure —
+ * never through religious decoration.
  */
 export const movements: Movement[] = [
   { id: 'arrival', label: 'Arrival', question: 'Who am I?' },
@@ -35,4 +40,22 @@ export const movements: Movement[] = [
   { id: 'building', label: 'Building', question: 'What have I built?' },
   { id: 'contribution', label: 'Contribution', question: 'Where can I create value?' },
   { id: 'horizon', label: 'Horizon', question: 'Where am I going?' },
+]
+
+/**
+ * Minimal navigation — supports the story, never competes with it.
+ * Items unlock (`enabled: true`) as their sections materialize,
+ * so the header can never link to a dead anchor.
+ */
+export interface NavItem {
+  label: string
+  href: string
+  enabled: boolean
+}
+
+export const navItems: NavItem[] = [
+  { label: 'Story', href: '#who-i-am', enabled: true },
+  { label: 'Journey', href: '#proof', enabled: false },
+  { label: 'Work', href: '#building', enabled: false },
+  { label: 'Connect', href: '#horizon', enabled: false },
 ]

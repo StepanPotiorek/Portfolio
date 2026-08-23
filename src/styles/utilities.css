@@ -49,3 +49,67 @@
 .skip-link:focus-visible {
   transform: none;
 }
+
+/* Scroll-reveal choreography — active only when JS is present
+   and the visitor accepts motion. Otherwise: fully visible, always. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .reveal {
+    opacity: 0;
+    translate: 0 18px;
+  }
+
+  html.js .reveal.is-visible {
+    opacity: 1;
+    translate: 0 0;
+    transition:
+      opacity var(--duration-slow) var(--ease-out),
+      translate var(--duration-slow) var(--ease-out);
+  }
+
+  /* Editorial type-morph: Fraunces optical size sharpens as it arrives. */
+  html.js .reveal .reveal-type {
+    font-variation-settings: 'opsz' 10;
+  }
+
+  html.js .reveal.is-visible .reveal-type {
+    font-variation-settings: 'opsz' 40;
+    transition: font-variation-settings 900ms var(--ease-out);
+  }
+}
+
+/* Restrained CTA buttons. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.7em 1.4em;
+  border-radius: 3px;
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+  font-weight: 550;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+.btn-solid {
+  background: var(--text);
+  color: var(--paper);
+}
+
+.btn-solid:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-ghost {
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.btn-ghost:hover {
+  border-color: var(--accent-line);
+  color: var(--accent);
+}

@@ -12,6 +12,9 @@ import './styles/utilities.css'
 
 import App from './App.tsx'
 
+// Marks JS availability — reveal choreography only activates with this class.
+document.documentElement.classList.add('js')
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />

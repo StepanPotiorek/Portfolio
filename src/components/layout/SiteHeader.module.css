@@ -7,6 +7,8 @@
   min-height: var(--header-height);
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
 }
 
 .wordmark {
@@ -18,4 +20,43 @@
   text-decoration: none;
 }
 
-/* Movement navigation arrives in Phase 1 (Plan v2 §2). */
+.nav {
+  display: flex;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navLink {
+  font-size: var(--text-size-sm);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text-soft);
+  text-decoration: none;
+
+  /* Traveling underline — the bridge motif at micro scale. */
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: left calc(100% - 2px);
+  background-size: 0% 1px;
+  transition:
+    color var(--duration-fast) var(--ease-out),
+    background-size var(--duration-base) var(--ease-out);
+}
+
+.navLink:hover,
+.navLink:focus-visible {
+  color: var(--accent);
+  background-size: 100% 1px;
+}
+
+@media (max-width: 480px) {
+  .wordmark {
+    font-size: 1rem;
+  }
+
+  .nav {
+    gap: var(--space-sm);
+  }
+}
