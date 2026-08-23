@@ -1,0 +1,21 @@
+.header {
+  border-bottom: 1px solid var(--line-soft);
+  background: var(--paper);
+}
+
+.inner {
+  min-height: var(--header-height);
+  display: flex;
+  align-items: center;
+}
+
+.wordmark {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  font-weight: 560;
+  letter-spacing: 0.005em;
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* Movement navigation arrives in Phase 1 (Plan v2 §2). */

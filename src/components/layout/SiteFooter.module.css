@@ -1,0 +1,18 @@
+.footer {
+  margin-top: var(--space-3xl);
+  border-top: 1px solid var(--line-soft);
+  padding-block: var(--space-xl) var(--space-lg);
+}
+
+.colophon {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-size-md);
+  color: var(--text-soft);
+}
+
+.fineprint {
+  margin-top: var(--space-sm);
+  font-size: var(--text-size-sm);
+  color: var(--text-faint);
+}

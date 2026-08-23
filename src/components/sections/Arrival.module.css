@@ -1,0 +1,28 @@
+.arrival {
+  min-height: calc(88svh - var(--header-height));
+  display: flex;
+  align-items: center;
+  padding-block: var(--space-2xl);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.title {
+  font-size: var(--text-size-display);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+}
+
+.essence {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-size-lg);
+  font-weight: 420;
+  color: var(--text-soft);
+  max-width: 42ch;
+}
