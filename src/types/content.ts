@@ -64,6 +64,27 @@ export interface Principle {
   commitment: string
 }
 
+/** Relationship group of a professional reference. */
+export type ReferenceCategory = 'workers' | 'managers' | 'colleagues' | 'partners'
+
+/**
+ * A professional reference — someone's words about working with Štěpán.
+ * Quotes must be verbatim and published only with the person's consent;
+ * only `kind: 'fact'` entries ever render.
+ */
+export interface Reference {
+  id: string
+  quote: string
+  name: string
+  /** Role and/or relationship to Štěpán. */
+  role?: string
+  organization?: string
+  category?: ReferenceCategory
+  /** Public professional profile (e.g. LinkedIn). */
+  profileUrl?: string
+  kind: FactKind
+}
+
 /** Two sides of the bridge, per the approved composition. */
 export interface BridgeSide {
   id: 'people' | 'organization'

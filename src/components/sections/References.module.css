@@ -1,0 +1,92 @@
+.section {
+  padding-block: var(--space-3xl);
+  border-top: 1px solid var(--line-soft);
+}
+
+.title {
+  margin-top: var(--space-sm);
+  font-size: var(--text-size-xl);
+}
+
+.lead {
+  margin-top: var(--space-md);
+  color: var(--text-soft);
+  max-width: var(--measure);
+}
+
+.list {
+  margin-top: var(--space-2xl);
+}
+
+.figure {
+  margin: 0;
+  padding-block: var(--space-xl);
+  border-top: 1px solid var(--line-soft);
+  max-width: 58ch;
+}
+
+.mark {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 2.75rem;
+  line-height: 1;
+  margin-bottom: var(--space-xs);
+  color: var(--accent);
+  opacity: 0.35;
+}
+
+.quote {
+  margin: 0;
+}
+
+.quote p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 420;
+  font-size: var(--text-size-lg);
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.attrib {
+  margin-top: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xs);
+}
+
+.name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.meta {
+  font-size: var(--text-size-sm);
+  color: var(--text-faint);
+}
+
+.profile {
+  align-self: start;
+  margin-top: var(--space-2xs);
+  font-size: var(--text-size-sm);
+
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: left calc(100% - 2px);
+  background-size: 0% 1px;
+  transition:
+    color var(--duration-fast) var(--ease-out),
+    background-size var(--duration-base) var(--ease-out);
+}
+
+.profile:hover,
+.profile:focus-visible {
+  background-size: 100% 1px;
+}
+
+/* Editorial asymmetry on wide screens — alternating indent, no cards. */
+@media (min-width: 56.25rem) {
+  .list > :nth-child(even) .figure {
+    margin-left: clamp(3rem, 10vw, 10rem);
+  }
+}

@@ -55,6 +55,7 @@ export interface NavItem {
 
 export const navItems: NavItem[] = [
   { label: 'Story', href: '#who-i-am', enabled: true },
+  { label: 'References', href: '#references', enabled: false },
   { label: 'Journey', href: '#proof', enabled: false },
   { label: 'Work', href: '#building', enabled: false },
   { label: 'Connect', href: '#horizon', enabled: false },

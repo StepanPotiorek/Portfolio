@@ -2,6 +2,7 @@ import { SiteHeader } from './components/layout/SiteHeader'
 import { SiteFooter } from './components/layout/SiteFooter'
 import { Arrival } from './components/sections/Arrival'
 import { WhoIAm } from './components/sections/WhoIAm'
+import { References } from './components/sections/References'
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <main id="main">
         <Arrival />
         <WhoIAm />
+        <References />
       </main>
       <SiteFooter />
     </>
