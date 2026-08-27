@@ -1,0 +1,67 @@
+.motto {
+  padding-block: var(--space-3xl);
+  border-top: 1px solid var(--line-soft);
+}
+
+/* Generous, calm container that lets the words breathe. */
+.inner {
+  display: grid;
+  gap: var(--space-md);
+  justify-items: center;
+  text-align: center;
+  padding-block: var(--space-2xl);
+}
+
+.mark {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  line-height: 1;
+  color: var(--accent);
+  opacity: 0.3;
+  margin-bottom: var(--space-2xs);
+}
+
+/* The motto itself — always Czech, always exact. */
+.czech {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 440;
+  font-size: var(--text-size-lg);
+  line-height: 1.6;
+  letter-spacing: -0.005em;
+  color: var(--text);
+  max-width: 26ch;
+  text-wrap: balance;
+}
+
+/* Subtle origin — respectful, never decorated with imagery. */
+.origin {
+  margin-top: var(--space-2xs);
+  font-size: var(--text-size-sm);
+  font-weight: 550;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+/* Thin hairline rule to ground the moment. */
+.rule {
+  width: 4rem;
+  height: 1px;
+  background: var(--line);
+  margin-top: var(--space-sm);
+}
+
+/* Professional connection — a quiet English counterpoint below. */
+.profession {
+  max-width: 46ch;
+  color: var(--text-soft);
+  margin-top: var(--space-md);
+  font-size: var(--text-size-md);
+}
+
+@media (min-width: 40rem) {
+  .czech {
+    font-size: var(--text-size-xl);
+  }
+}

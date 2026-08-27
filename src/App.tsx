@@ -3,6 +3,7 @@ import { SiteFooter } from './components/layout/SiteFooter'
 import { Arrival } from './components/sections/Arrival'
 import { WhoIAm } from './components/sections/WhoIAm'
 import { MyStory } from './components/sections/MyStory'
+import { Motto } from './components/sections/Motto'
 import { References } from './components/sections/References'
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <Arrival />
         <WhoIAm />
         <MyStory />
+        <Motto />
         <References />
       </main>
       <SiteFooter />
