@@ -12,29 +12,33 @@
   padding-block: var(--space-2xl) var(--space-xl);
 }
 
-.title {
-  margin-top: var(--space-sm);
-  font-size: var(--text-size-display);
-  font-weight: 500;
-  line-height: 1.02;
-  letter-spacing: -0.015em;
+/* Eyebrow is `.kicker` (from utilities); add breathing room below it. */
+.inner > :global(.kicker) {
+  margin-bottom: var(--space-md);
 }
 
-.statement {
-  margin-top: var(--space-md);
-  font-family: var(--font-serif);
-  font-size: var(--text-size-xl);
-  font-weight: 480;
-  line-height: 1.18;
-  letter-spacing: -0.005em;
-  max-width: 26ch;
+/* Main headline — identity-first, editorial, large. */
+.headline {
+  font-size: var(--text-size-display);
+  font-weight: 500;
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  max-width: 19ch;
   text-wrap: balance;
 }
 
-.support {
+.subhead {
   margin-top: var(--space-md);
   color: var(--text-soft);
-  max-width: 46ch;
+  max-width: 52ch;
+}
+
+.identityRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
 }
 
 .location {
@@ -42,7 +46,6 @@
   align-items: center;
   flex-wrap: wrap;
   gap: var(--space-2xs);
-  margin-top: var(--space-md);
   font-size: var(--text-size-sm);
   color: var(--text-soft);
   text-decoration: none;
@@ -77,13 +80,48 @@
   background-size: 100% 1px;
 }
 
+.divider {
+  width: 1px;
+  height: 1.1em;
+  background: var(--line);
+}
+
+/* Quiet foundation line — honest, never preached. */
+.foundation {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-size-sm);
+  color: var(--text-faint);
+}
+
 .ctas {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-sm);
-  margin-top: var(--space-lg);
+  margin-top: var(--space-xl);
 }
 
 .spanWrap {
   padding-bottom: var(--space-lg);
+}
+
+@media (max-width: 480px) {
+  .identityRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2xs);
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .headline {
+    font-size: clamp(2.25rem, 12vw, 3rem);
+    line-height: 1.08;
+  }
+
+  .ctas {
+    margin-top: var(--space-lg);
+  }
 }

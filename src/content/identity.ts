@@ -1,34 +1,52 @@
 import type { FactKind } from '../types/content'
 
+/** Call-to-action button; `enabled` governs render, `variant` its style. */
+export interface Cta {
+  label: string
+  href: string
+  enabled: boolean
+  variant: 'solid' | 'ghost'
+}
+
 /**
- * ARRIVAL — hero. Introduces the person and the space he works in.
- * Editorial statement drafted from the approved positioning; flagged for review.
+ * ARRIVAL — hero. Introduces the person, not the job title.
+ * Identity-first: people, coordination, service, responsibility.
+ * Drafted from the approved positioning; all copy flagged for review.
  */
 export const arrival = {
-  kicker: 'People & Operations',
+  /** Eyebrow — the three working verbs. */
+  eyebrow: 'People · Operations · Service',
 
-  /** Drafted headline statement for review — identity before job title. */
-  statement: {
-    text: 'The space between people and organizations is where I do my work.',
+  /**
+   * Main headline — human-centered, not a job-title declaration.
+   * Coordination framed as service, not authority.
+   */
+  headline: {
+    text: 'I work with people. I coordinate what is complex. I take responsibility for making their experience better.',
     kind: 'placeholder' as FactKind,
   },
 
-  /** Drafted supporting line for review — how I think / what I do. */
-  support: {
-    text: 'Listening first. Connecting what belongs together. Staying until both sides arrive understood.',
+  /** Subhead — the intersection, with international workforce support. */
+  subhead: {
+    text: 'My work sits where people, coordination and practical problem-solving meet — shaped by real experience supporting an international workforce across languages and cultures.',
+    kind: 'placeholder' as FactKind,
+  },
+
+  /** Quiet foundation line — faith framed honestly, never preached at. */
+  foundation: {
+    text: 'This is how I serve — because of what I believe.',
     kind: 'placeholder' as FactKind,
   },
 
   /**
    * Restrained CTAs. Only `enabled` items render, so no dead anchors ship;
-   * journey/work/connect unlock with their sections (Phase 2+).
+   * work/journey/connect unlock with their sections.
    */
   ctas: [
-    { label: 'Begin the story', href: '#who-i-am', enabled: true },
-    { label: 'View my journey', href: '#proof', enabled: false },
-    { label: 'View my work', href: '#building', enabled: false },
-    { label: 'Connect', href: '#horizon', enabled: false },
-  ],
+    { label: 'Get to Know Me', href: '#who-i-am', enabled: true, variant: 'ghost' },
+    { label: 'Explore My Work', href: '#building', enabled: false, variant: 'solid' },
+    { label: 'Connect', href: '#horizon', enabled: false, variant: 'ghost' },
+  ] as Cta[],
 
   bridge: {
     sideA: 'People',
