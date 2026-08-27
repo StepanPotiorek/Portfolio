@@ -10,9 +10,17 @@ export const site = {
 
   /**
    * Public location — several places share this name, so the postal code
-   * 739 59 must ALWAYS accompany "Střítež". Never display a street address.
+   * 739 59 must ALWAYS accompany "Střítež". The visible text carries
+   * NO house number; the full delivery address lives only in `detail`,
+   * which feeds the Google Maps destination URL and is never decrypted to text.
    */
-  location: 'Střítež, 739 59, Czech Republic',
+  location: {
+    /** Visible, human label — house number deliberately absent. */
+    visible: 'Střítež, 739 59, Czech Republic',
+    /** Full destination for the external Google Maps link only. */
+    detail: 'Střítež 234, 739 59, Czech Republic',
+    mapsLabel: 'View on Google Maps',
+  },
 
   /** Contact channels — awaiting decision, rendered nowhere while null. */
   links: {

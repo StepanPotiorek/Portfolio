@@ -40,17 +40,41 @@
 .location {
   display: inline-flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: var(--space-2xs);
   margin-top: var(--space-md);
   font-size: var(--text-size-sm);
-  color: var(--text-faint);
+  color: var(--text-soft);
+  text-decoration: none;
+  border-radius: 2px;
 }
 
-.location::before {
-  content: '';
-  width: 2.5rem;
-  height: 1px;
-  background: var(--line);
+.location:hover {
+  color: var(--accent);
+}
+
+.pinIcon {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  margin-right: var(--space-3xs);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.mapsLink {
+  margin-left: var(--space-2xs);
+  font-style: italic;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: left calc(100% - 1px);
+  background-size: 0% 1px;
+  transition:
+    color var(--duration-fast) var(--ease-out),
+    background-size var(--duration-base) var(--ease-out);
+}
+
+.location:hover .mapsLink {
+  background-size: 100% 1px;
 }
 
 .ctas {
