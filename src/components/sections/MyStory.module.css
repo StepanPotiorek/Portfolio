@@ -1,0 +1,205 @@
+.section {
+  padding-block: var(--space-3xl);
+  border-top: 1px solid var(--line-soft);
+}
+
+.headerInner {
+  display: grid;
+  gap: var(--space-md);
+}
+
+/* Theme thesis — large editorial serif statement. */
+.thesis {
+  margin-top: var(--space-sm);
+  font-size: var(--text-size-xl);
+  font-weight: 480;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+  max-width: 24ch;
+  text-wrap: balance;
+}
+
+.lead {
+  color: var(--text-soft);
+  max-width: 48ch;
+}
+
+/* Coordinator, redefined — contrast block. */
+.compare {
+  margin-top: var(--space-2xl);
+}
+
+.compareHead {
+  margin-bottom: var(--space-md);
+}
+
+.compareKicker {
+  margin-bottom: var(--space-2xs);
+}
+
+.compareIntro {
+  color: var(--text-soft);
+  max-width: 44ch;
+}
+
+.compareGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-md);
+}
+
+@media (min-width: 56.25rem) {
+  .compareGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.side {
+  border-top: 1px solid var(--line);
+  padding-top: var(--space-md);
+}
+
+.sideBefore {
+  color: var(--text-faint);
+}
+
+.sideAfter {
+  border-top-color: var(--accent-line);
+}
+
+.sideLabel {
+  font-size: var(--text-size-sm);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-sm);
+}
+
+.sideBefore .sideLabel {
+  color: var(--text-faint);
+}
+
+.sideAfter .sideLabel {
+  color: var(--accent);
+}
+
+.sideList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.sideList li {
+  position: relative;
+  padding-left: 1.25em;
+  color: var(--text-soft);
+}
+
+.sideList li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 0.6em;
+  height: 1px;
+  background: var(--line);
+}
+
+.sideAfter .sideList li::before {
+  background: var(--accent-line);
+}
+
+/* Štěpán's memory line — a quiet, wide statement. */
+.memory {
+  margin-top: var(--space-2xl);
+  max-width: 40ch;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 420;
+  font-size: var(--text-size-xl);
+  line-height: 1.45;
+  color: var(--text);
+}
+
+/* Verb chain — progressive reveal. */
+.verbs {
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-2xl);
+  border-top: 1px solid var(--line-soft);
+}
+
+.verbItem {
+  display: grid;
+  gap: var(--space-2xs);
+  padding-block: var(--space-md);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.verb {
+  font-family: var(--font-serif);
+  font-size: var(--text-size-lg);
+  font-weight: 480;
+  letter-spacing: -0.005em;
+}
+
+.verbNote {
+  color: var(--text-soft);
+  font-size: var(--text-size-sm);
+}
+
+/* Filipino experience — human, not a category. */
+.filipino {
+  margin-top: var(--space-3xl);
+}
+
+.filipinoTitle {
+  margin-top: var(--space-sm);
+  font-size: var(--text-size-xl);
+}
+
+.filipinoLead {
+  margin-top: var(--space-sm);
+  color: var(--text-soft);
+  max-width: 44ch;
+}
+
+.themes {
+  margin-top: var(--space-lg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs);
+}
+
+.themeTag {
+  font-size: var(--text-size-sm);
+  color: var(--text-soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.35em 0.9em;
+}
+
+.placeholder {
+  margin-top: var(--space-lg);
+  padding: var(--space-md);
+  border: 1px dashed var(--line);
+  border-radius: 3px;
+  color: var(--text-faint);
+  font-size: var(--text-size-sm);
+  max-width: 52ch;
+}
+
+/* Departure toward the foundation — quiet, spacious. */
+.departure {
+  margin-top: var(--space-3xl);
+  max-width: 34ch;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 420;
+  font-size: var(--text-size-lg);
+  line-height: 1.5;
+  color: var(--text);
+}
